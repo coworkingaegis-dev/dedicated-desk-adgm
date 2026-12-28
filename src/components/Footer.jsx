@@ -65,7 +65,7 @@ function Footer() {
   }}
 >
   <p style={{ margin: 0, flex: "1 1 320px", maxWidth: "820px" }}>
-    © 2026 Aegis Coworking. Aegis Coworking is an ADGM-licensed workspace
+    © 2026 Aegis Coworking. Aegis is an ADGM-licensed workspace
     provider (Licence No. 39469). This website is not operated by Abu Dhabi
     Global Market, and we do not issue government licences.
   </p>
