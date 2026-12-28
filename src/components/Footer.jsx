@@ -54,7 +54,7 @@ function Footer() {
         </div>
       </div>
       <div className="wrap ft-bottom">
-       <p>© 2026 Aegis Coworking. This site is dedicated information portal for Aegis Coworking, the leading ADGM office provider.</p>
+       <p>© 2026 Aegis Coworking. Aegis Coworking is an ADGM-licensed workspace provider (Licence No. 39469). This website is not operated by Abu Dhabi Global Market, and we do not issue government licences.</p>
         <p>Addax Tower, Al Reem Island, ADGM</p>
       </div>
     </footer>
