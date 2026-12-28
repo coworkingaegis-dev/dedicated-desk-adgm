@@ -53,8 +53,12 @@ function Footer() {
           <p className="ft-hours">24/7 for dedicated desk &amp; office members. Tours Mon–Fri, 9:00 AM–6:00 PM</p>
         </div>
       </div>
-      <div
+     <div
   style={{
+    width: "min(1440px, calc(100% - 48px))",
+    margin: "32px auto 0",
+    padding: "24px 0 104px",
+    borderTop: "1px solid rgba(255, 255, 255, 0.12)",
     display: "flex",
     flexWrap: "wrap",
     justifyContent: "space-between",
