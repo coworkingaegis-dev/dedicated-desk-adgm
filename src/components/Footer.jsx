@@ -53,10 +53,25 @@ function Footer() {
           <p className="ft-hours">24/7 for dedicated desk &amp; office members. Tours Mon–Fri, 9:00 AM–6:00 PM</p>
         </div>
       </div>
-      <div className="wrap ft-bottom">
-       <p>© 2026 Aegis Coworking. Aegis Coworking is an ADGM-licensed workspace provider (Licence No. 39469). This website is not operated by Abu Dhabi Global Market, and we do not issue government licences.</p>
-        <p>Addax Tower, Al Reem Island, ADGM</p>
-      </div>
+      <div
+  style={{
+    display: "flex",
+    flexWrap: "wrap",
+    justifyContent: "space-between",
+    alignItems: "flex-start",
+    gap: "12px 48px",
+    fontSize: "14px",
+    lineHeight: 1.7,
+  }}
+>
+  <p style={{ margin: 0, flex: "1 1 320px", maxWidth: "820px" }}>
+    © 2026 Aegis Coworking. Aegis Coworking is an ADGM-licensed workspace
+    provider (Licence No. 39469). This website is not operated by Abu Dhabi
+    Global Market, and we do not issue government licences.
+  </p>
+
+  <p style={{ margin: 0 }}>Addax Tower, Al Reem Island, ADGM</p>
+</div>
     </footer>
   )
 }
