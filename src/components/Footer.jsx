@@ -57,7 +57,7 @@ function Footer() {
   style={{
     width: "min(1440px, calc(100% - 48px))",
     margin: "32px auto 0",
-    padding: "24px 0 104px",
+   padding: "24px 0 24px",
     borderTop: "1px solid rgba(255, 255, 255, 0.12)",
     display: "flex",
     flexWrap: "wrap",
